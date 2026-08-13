@@ -1,7 +1,8 @@
 # Phone Specs API 🚀
 
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-❤-ea4aaa?logo=github)](https://github.com/sponsors/rinehartwang1979)
-[![RapidAPI](https://img.shields.io/badge/RapidAPI-Listing-0055ff)](https://rapidapi.com/rinehartwang1979/api/phone-specs)](https://rapidapi.com/rinehartwang1979/api/phone-specs)
+[![RapidAPI](https://img.shields.io/badge/RapidAPI-Listing-0055ff)](https://rapidapi.com/rinehartwang1979/api/phone-specs)
+[![public-apis](https://img.shields.io/badge/public--apis-收录-1f883d)](https://github.com/public-apis/public-apis)
 [![Railway](https://img.shields.io/badge/Railway-Deployed-0B0D1E?logo=railway)](https://phone-specs-api-production.up.railway.app)
 [![Phones](https://img.shields.io/badge/Phones-263-00d4aa)](https://phone-specs-api-production.up.railway.app/api/v1/stats)
 [![Gumroad](https://img.shields.io/badge/Buy_Dataset-$9.99-ff90e8?logo=gumroad)](https://rinehart82.gumroad.com/l/qbqrhi)
