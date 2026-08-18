@@ -4,12 +4,12 @@
 [![RapidAPI](https://img.shields.io/badge/RapidAPI-Listing-0055ff)](https://rapidapi.com/rinehartwang1979/api/phone-specs)
 [![public-apis](https://img.shields.io/badge/public--apis-收录-1f883d)](https://github.com/public-apis/public-apis)
 [![Railway](https://img.shields.io/badge/Railway-Deployed-0B0D1E?logo=railway)](https://phone-specs-api-production.up.railway.app)
-[![Phones](https://img.shields.io/badge/Phones-263-00d4aa)](https://phone-specs-api-production.up.railway.app/api/v1/stats)
+[![Phones](https://img.shields.io/badge/Phones-276-00d4aa)](https://phone-specs-api-production.up.railway.app/api/v1/stats)
 [![Gumroad](https://img.shields.io/badge/Buy_Dataset-$9.99-ff90e8?logo=gumroad)](https://rinehart82.gumroad.com/l/qbqrhi)
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app)
 
-**REST API for smartphone specifications** — 263 phones across 29 brands with 38 field structured schema. Deployed on Railway, distributed via [RapidAPI](https://rapidapi.com).
+**REST API for smartphone specifications** — 276 phones across 31 brands with 38 field structured schema. Deployed on Railway, distributed via [RapidAPI](https://rapidapi.com).
 
 ## Quick Start
 
@@ -178,7 +178,7 @@ MIT
 
 ## Buy the Dataset
 
-Prefer the raw data? Get the complete CSV with all 263 phones:
+Prefer the raw data? Get the complete CSV with all 276 phones:
 
 - **Format**: CSV (UTF-8), 38 fields, ready for Excel / Pandas / SQL
 - **Fields**: brand, model, chipset, camera specs, battery, display, dimensions, and more
